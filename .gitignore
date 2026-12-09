@@ -1,0 +1,12 @@
+# Vivado generated files (recreated when the project is opened/run)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.*
